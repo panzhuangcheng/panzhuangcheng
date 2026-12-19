@@ -1,5 +1,3 @@
-<img align="right" src="./assets/portrait.jpg" width="98" alt="Zhuangcheng Pan 潘庄城">
-
 ## Zhuangcheng Pan 潘&#8288;庄&#8288;城
 
 Undergraduate in Communication Engineering<br>
